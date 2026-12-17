@@ -1,0 +1,8 @@
+{
+  "ruta_km": 4.320930000000001,
+  "calles_bidireccional": 9368,
+  "calles_astar": 1668,
+  "calles_dijkstra": 23560,
+  "cociente_vs_astar": 0.1780529461998292,
+  "encuentro_km_desde_catedral": 1.5473215998615613
+}
